@@ -1,7 +1,5 @@
 # Customer Shopping Behavior Analysis
 
-![Customer Behavior Dashboard](customerdashboard.png)
-
 ## Overview
 An end-to-end analytics project examining 3,900 customer transactions to identify purchasing patterns across demographics, product categories and subscription status. The workflow covers data preparation in Python, business analysis in PostgreSQL and reporting in Power BI.
 
